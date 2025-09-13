@@ -1,0 +1,14 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+#home .background {
+  transition: transform 1s ease-out;
+}
+
+#home.scrolled .background {
+  transform: scale(1.05);
+}
